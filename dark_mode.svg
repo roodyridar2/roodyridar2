@@ -58,7 +58,7 @@
         <text x="100" y="46" class="name">Ayub Mahmood</text>
         <text x="100" y="72" class="tagline">Software Engineer @ Otee <tspan class="f">·</tspan> Erbil, Kurdistan <tspan class="f">·</tspan> Arch + Hyprland</text>
         <text x="904" y="46" font-size="14" font-weight="700" class="bl" text-anchor="end">ayub.is-a.dev</text>
-        <text x="904" y="72" font-size="12" font-weight="600" class="m" text-anchor="end">uptime <tspan id="age_data" class="gr">23 years, 10 months, 17 days</tspan></text>
+        <text x="904" y="72" font-size="12" font-weight="600" class="m" text-anchor="end">uptime <tspan id="age_data" class="gr">23 years, 10 months, 18 days</tspan></text>
     </g>
 
     <!-- Stat tiles -->
@@ -66,7 +66,7 @@
         <g>
             <rect width="223" height="110" rx="12" fill="rgba(166, 227, 161, 0.08)" stroke="rgba(166, 227, 161, 0.25)"/>
             <text x="22" y="32" class="lbl">CURRENT STREAK</text>
-            <text x="22" y="82"><tspan id="streak_data" class="big gr">31</tspan><tspan id="streak_unit" dx="10" class="unit">days</tspan></text>
+            <text x="22" y="82"><tspan id="streak_data" class="big gr">32</tspan><tspan id="streak_unit" dx="10" class="unit">days</tspan></text>
         </g>
         <g transform="translate(235, 0)">
             <rect width="223" height="110" rx="12" fill="rgba(203, 166, 247, 0.08)" stroke="rgba(203, 166, 247, 0.25)"/>
@@ -76,7 +76,7 @@
         <g transform="translate(470, 0)">
             <rect width="223" height="110" rx="12" fill="rgba(137, 180, 250, 0.08)" stroke="rgba(137, 180, 250, 0.25)"/>
             <text x="22" y="32" class="lbl">CONTRIBUTIONS · PAST YEAR</text>
-            <text x="22" y="82"><tspan id="contrib_data" class="big bl">4,864</tspan></text>
+            <text x="22" y="82"><tspan id="contrib_data" class="big bl">4,895</tspan></text>
         </g>
         <g transform="translate(705, 0)">
             <rect width="223" height="110" rx="12" fill="#1E1E2E" stroke="#313244"/>
@@ -93,20 +93,20 @@
             <line x1="0" y1="20" x2="512" y2="20" stroke="#313244" stroke-dasharray="4,4"/>
             <line x1="0" y1="70" x2="512" y2="70" stroke="#313244" stroke-dasharray="4,4"/>
             <line x1="0" y1="120" x2="512" y2="120" stroke="#45475A"/>
-            <path id="bar_0" d="M 28,120 L 28,43 Q 28,38 33,38 L 63,38 Q 68,38 68,43 L 68,120 Z" class="bar"/>
-            <text id="day_0" x="48" y="142" class="day">Wed</text>
-            <path id="bar_1" d="M 100,120 L 100,88 Q 100,83 105,83 L 135,83 Q 140,83 140,88 L 140,120 Z" class="bar"/>
-            <text id="day_1" x="120" y="142" class="day">Thu</text>
-            <path id="bar_2" d="M 172,120 L 172,110 Q 172,105 177,105 L 207,105 Q 212,105 212,110 L 212,120 Z" class="bar"/>
-            <text id="day_2" x="192" y="142" class="day">Fri</text>
-            <path id="bar_3" d="M 244,120 L 244,65 Q 244,60 249,60 L 279,60 Q 284,60 284,65 L 284,120 Z" class="bar"/>
-            <text id="day_3" x="264" y="142" class="day">Sat</text>
-            <path id="bar_4" d="M 316,120 L 316,85 Q 316,80 321,80 L 351,80 Q 356,80 356,85 L 356,120 Z" class="bar"/>
-            <text id="day_4" x="336" y="142" class="day">Sun</text>
-            <path id="bar_5" d="M 388,120 L 388,55 Q 388,50 393,50 L 423,50 Q 428,50 428,55 L 428,120 Z" class="bar"/>
-            <text id="day_5" x="408" y="142" class="day">Mon</text>
-            <path id="bar_6" d="M 460,120 L 460,25 Q 460,20 465,20 L 495,20 Q 500,20 500,25 L 500,120 Z" class="bar-active"/>
-            <text id="day_6" x="480" y="142" class="day">Tue</text>
+            <path id="bar_0" d="M 28,120 L 28,103 Q 28,98 33,98 L 63,98 Q 68,98 68,103 L 68,120 Z" class="bar"/>
+            <text id="day_0" x="48" y="142" class="day">Thu</text>
+            <path id="bar_1" d="M 100,120 L 100,116 Q 100,111 105,111 L 135,111 Q 140,111 140,116 L 140,120 Z" class="bar"/>
+            <text id="day_1" x="120" y="142" class="day">Fri</text>
+            <path id="bar_2" d="M 172,120 L 172,89 Q 172,84 177,84 L 207,84 Q 212,84 212,89 L 212,120 Z" class="bar"/>
+            <text id="day_2" x="192" y="142" class="day">Sat</text>
+            <path id="bar_3" d="M 244,120 L 244,101 Q 244,96 249,96 L 279,96 Q 284,96 284,101 L 284,120 Z" class="bar"/>
+            <text id="day_3" x="264" y="142" class="day">Sun</text>
+            <path id="bar_4" d="M 316,120 L 316,83 Q 316,78 321,78 L 351,78 Q 356,78 356,83 L 356,120 Z" class="bar"/>
+            <text id="day_4" x="336" y="142" class="day">Mon</text>
+            <path id="bar_5" d="M 388,120 L 388,25 Q 388,20 393,20 L 423,20 Q 428,20 428,25 L 428,120 Z" class="bar"/>
+            <text id="day_5" x="408" y="142" class="day">Tue</text>
+            <path id="bar_6" d="M 460,120 L 460,117 Q 460,112 465,112 L 495,112 Q 500,112 500,117 L 500,120 Z" class="bar-active"/>
+            <text id="day_6" x="480" y="142" class="day">Wed</text>
         </g>
     </g>
 
@@ -114,12 +114,12 @@
     <g transform="translate(588, 254)">
         <rect width="356" height="210" rx="12" fill="#1E1E2E" stroke="#313244" filter="url(#softShadow)"/>
         <text x="22" y="32" class="lbl">LINES OF CODE</text>
-        <text x="22" y="66" id="loc_data" font-size="28" font-weight="800" class="t">14,880,490</text>
-        <text x="22" y="90" font-size="12" font-weight="700"><tspan id="loc_add" class="gr">++ 32,476,867</tspan><tspan dx="14" id="loc_del" class="rd">-- 17,596,377</tspan></text>
+        <text x="22" y="66" id="loc_data" font-size="28" font-weight="800" class="t">14,888,159</text>
+        <text x="22" y="90" font-size="12" font-weight="700"><tspan id="loc_add" class="gr">++ 32,484,965</tspan><tspan dx="14" id="loc_del" class="rd">-- 17,596,806</tspan></text>
         <line x1="22" y1="106" x2="334" y2="106" stroke="#313244"/>
         <text x="22" y="128" class="lbl">COMMITS</text>
         <text x="182" y="128" class="lbl">FOLLOWERS</text>
-        <text x="22" y="152" id="commit_data" class="num">4,520</text>
+        <text x="22" y="152" id="commit_data" class="num">4,545</text>
         <text x="182" y="152" id="follower_data" class="num">13</text>
         <g transform="translate(22, 172)">
             <rect width="66" height="22" rx="11" fill="#181825" stroke="#313244"/><text x="33" y="15" class="chip">Flutter</text>
