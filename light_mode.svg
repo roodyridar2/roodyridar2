@@ -76,7 +76,7 @@
         <g transform="translate(470, 0)">
             <rect width="223" height="110" rx="12" fill="#EDF3FE" stroke="#D2E0FB"/>
             <text x="22" y="32" class="lbl">CONTRIBUTIONS · PAST YEAR</text>
-            <text x="22" y="82"><tspan id="contrib_data" class="big bl">4,911</tspan></text>
+            <text x="22" y="82"><tspan id="contrib_data" class="big bl">4,914</tspan></text>
         </g>
         <g transform="translate(705, 0)">
             <rect width="223" height="110" rx="12" fill="#FFFFFF" stroke="#E1E4ED"/>
@@ -114,12 +114,12 @@
     <g transform="translate(588, 254)">
         <rect width="356" height="210" rx="12" fill="#FFFFFF" stroke="#E1E4ED" filter="url(#softShadow)"/>
         <text x="22" y="32" class="lbl">LINES OF CODE</text>
-        <text x="22" y="66" id="loc_data" font-size="28" font-weight="800" class="t">14,889,286</text>
-        <text x="22" y="90" font-size="12" font-weight="700"><tspan id="loc_add" class="gr">++ 32,486,168</tspan><tspan dx="14" id="loc_del" class="rd">-- 17,596,882</tspan></text>
+        <text x="22" y="66" id="loc_data" font-size="28" font-weight="800" class="t">14,891,704</text>
+        <text x="22" y="90" font-size="12" font-weight="700"><tspan id="loc_add" class="gr">++ 32,488,778</tspan><tspan dx="14" id="loc_del" class="rd">-- 17,597,074</tspan></text>
         <line x1="22" y1="106" x2="334" y2="106" stroke="#E1E4ED"/>
         <text x="22" y="128" class="lbl">COMMITS</text>
         <text x="182" y="128" class="lbl">FOLLOWERS</text>
-        <text x="22" y="152" id="commit_data" class="num">4,558</text>
+        <text x="22" y="152" id="commit_data" class="num">4,561</text>
         <text x="182" y="152" id="follower_data" class="num">13</text>
         <g transform="translate(22, 172)">
             <rect width="66" height="22" rx="11" fill="#F4F5F9" stroke="#E1E4ED"/><text x="33" y="15" class="chip">Flutter</text>
