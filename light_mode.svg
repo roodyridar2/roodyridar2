@@ -58,7 +58,7 @@
         <text x="100" y="46" class="name">Ayub Mahmood</text>
         <text x="100" y="72" class="tagline">Software Engineer @ Otee <tspan class="f">·</tspan> Erbil, Kurdistan <tspan class="f">·</tspan> Arch + Hyprland</text>
         <text x="904" y="46" font-size="14" font-weight="700" class="bl" text-anchor="end">ayub.is-a.dev</text>
-        <text x="904" y="72" font-size="12" font-weight="600" class="m" text-anchor="end">uptime <tspan id="age_data" class="gr">23 years, 10 months, 24 days</tspan></text>
+        <text x="904" y="72" font-size="12" font-weight="600" class="m" text-anchor="end">uptime <tspan id="age_data" class="gr">23 years, 10 months, 25 days</tspan></text>
     </g>
 
     <!-- Stat tiles -->
@@ -71,12 +71,12 @@
         <g transform="translate(235, 0)">
             <rect width="223" height="110" rx="12" fill="#F4EEFE" stroke="#E0D2FB"/>
             <text x="22" y="32" class="lbl">REGIONAL RANK</text>
-            <text x="22" y="82"><tspan id="rank_data" class="big mv">#36</tspan><tspan dx="10" class="unit">Kurdistan</tspan></text>
+            <text x="22" y="82"><tspan id="rank_data" class="big mv">#33</tspan><tspan dx="10" class="unit">Kurdistan</tspan></text>
         </g>
         <g transform="translate(470, 0)">
             <rect width="223" height="110" rx="12" fill="#EDF3FE" stroke="#D2E0FB"/>
             <text x="22" y="32" class="lbl">CONTRIBUTIONS · PAST YEAR</text>
-            <text x="22" y="82"><tspan id="contrib_data" class="big bl">5,030</tspan></text>
+            <text x="22" y="82"><tspan id="contrib_data" class="big bl">5,069</tspan></text>
         </g>
         <g transform="translate(705, 0)">
             <rect width="223" height="110" rx="12" fill="#FFFFFF" stroke="#E1E4ED"/>
@@ -93,20 +93,20 @@
             <line x1="0" y1="20" x2="512" y2="20" stroke="#E1E4ED" stroke-dasharray="4,4"/>
             <line x1="0" y1="70" x2="512" y2="70" stroke="#E1E4ED" stroke-dasharray="4,4"/>
             <line x1="0" y1="120" x2="512" y2="120" stroke="#DCE0EA"/>
-            <path id="bar_0" d="M 28,120 L 28,98 Q 28,93 33,93 L 63,93 Q 68,93 68,98 L 68,120 Z" class="bar"/>
-            <text id="day_0" x="48" y="142" class="day">Wed</text>
-            <path id="bar_1" d="M 100,120 L 100,37 Q 100,32 105,32 L 135,32 Q 140,32 140,37 L 140,120 Z" class="bar"/>
-            <text id="day_1" x="120" y="142" class="day">Thu</text>
-            <path id="bar_2" d="M 172,120 L 172,103 Q 172,98 177,98 L 207,98 Q 212,98 212,103 L 212,120 Z" class="bar"/>
-            <text id="day_2" x="192" y="142" class="day">Fri</text>
-            <path id="bar_3" d="M 244,120 L 244,103 Q 244,98 249,98 L 279,98 Q 284,98 284,103 L 284,120 Z" class="bar"/>
-            <text id="day_3" x="264" y="142" class="day">Sat</text>
-            <path id="bar_4" d="M 316,120 L 316,25 Q 316,20 321,20 L 351,20 Q 356,20 356,25 L 356,120 Z" class="bar"/>
-            <text id="day_4" x="336" y="142" class="day">Sun</text>
-            <path id="bar_5" d="M 388,120 L 388,59 Q 388,54 393,54 L 423,54 Q 428,54 428,59 L 428,120 Z" class="bar"/>
-            <text id="day_5" x="408" y="142" class="day">Mon</text>
-            <path id="bar_6" d="M 460,120 L 460,92 Q 460,87 465,87 L 495,87 Q 500,87 500,92 L 500,120 Z" class="bar-active"/>
-            <text id="day_6" x="480" y="142" class="day">Tue</text>
+            <path id="bar_0" d="M 28,120 L 28,81 Q 28,76 33,76 L 63,76 Q 68,76 68,81 L 68,120 Z" class="bar"/>
+            <text id="day_0" x="48" y="142" class="day">Thu</text>
+            <path id="bar_1" d="M 100,120 L 100,114 Q 100,109 105,109 L 135,109 Q 140,109 140,114 L 140,120 Z" class="bar"/>
+            <text id="day_1" x="120" y="142" class="day">Fri</text>
+            <path id="bar_2" d="M 172,120 L 172,114 Q 172,109 177,109 L 207,109 Q 212,109 212,114 L 212,120 Z" class="bar"/>
+            <text id="day_2" x="192" y="142" class="day">Sat</text>
+            <path id="bar_3" d="M 244,120 L 244,75 Q 244,70 249,70 L 279,70 Q 284,70 284,75 L 284,120 Z" class="bar"/>
+            <text id="day_3" x="264" y="142" class="day">Sun</text>
+            <path id="bar_4" d="M 316,120 L 316,92 Q 316,87 321,87 L 351,87 Q 356,87 356,92 L 356,120 Z" class="bar"/>
+            <text id="day_4" x="336" y="142" class="day">Mon</text>
+            <path id="bar_5" d="M 388,120 L 388,25 Q 388,20 393,20 L 423,20 Q 428,20 428,25 L 428,120 Z" class="bar"/>
+            <text id="day_5" x="408" y="142" class="day">Tue</text>
+            <path id="bar_6" d="M 460,120 L 460,117 Q 460,112 465,112 L 495,112 Q 500,112 500,117 L 500,120 Z" class="bar-active"/>
+            <text id="day_6" x="480" y="142" class="day">Wed</text>
         </g>
     </g>
 
@@ -114,12 +114,12 @@
     <g transform="translate(588, 254)">
         <rect width="356" height="210" rx="12" fill="#FFFFFF" stroke="#E1E4ED" filter="url(#softShadow)"/>
         <text x="22" y="32" class="lbl">LINES OF CODE</text>
-        <text x="22" y="66" id="loc_data" font-size="28" font-weight="800" class="t">15,189,218</text>
-        <text x="22" y="90" font-size="12" font-weight="700"><tspan id="loc_add" class="gr">++ 32,823,595</tspan><tspan dx="14" id="loc_del" class="rd">-- 17,634,377</tspan></text>
+        <text x="22" y="66" id="loc_data" font-size="28" font-weight="800" class="t">15,246,868</text>
+        <text x="22" y="90" font-size="12" font-weight="700"><tspan id="loc_add" class="gr">++ 32,887,975</tspan><tspan dx="14" id="loc_del" class="rd">-- 17,641,107</tspan></text>
         <line x1="22" y1="106" x2="334" y2="106" stroke="#E1E4ED"/>
         <text x="22" y="128" class="lbl">COMMITS</text>
         <text x="182" y="128" class="lbl">FOLLOWERS</text>
-        <text x="22" y="152" id="commit_data" class="num">4,654</text>
+        <text x="22" y="152" id="commit_data" class="num">4,665</text>
         <text x="182" y="152" id="follower_data" class="num">13</text>
         <g transform="translate(22, 172)">
             <rect width="66" height="22" rx="11" fill="#F4F5F9" stroke="#E1E4ED"/><text x="33" y="15" class="chip">Flutter</text>
