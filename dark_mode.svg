@@ -58,7 +58,7 @@
         <text x="100" y="46" class="name">Ayub Mahmood</text>
         <text x="100" y="72" class="tagline">Software Engineer @ Otee <tspan class="f">·</tspan> Erbil, Kurdistan <tspan class="f">·</tspan> Arch + Hyprland</text>
         <text x="904" y="46" font-size="14" font-weight="700" class="bl" text-anchor="end">ayub.is-a.dev</text>
-        <text x="904" y="72" font-size="12" font-weight="600" class="m" text-anchor="end">uptime <tspan id="age_data" class="gr">23 years, 11 months, 0 days</tspan></text>
+        <text x="904" y="72" font-size="12" font-weight="600" class="m" text-anchor="end">uptime <tspan id="age_data" class="gr">23 years, 11 months, 1 day</tspan></text>
     </g>
 
     <!-- Stat tiles -->
@@ -94,19 +94,19 @@
             <line x1="0" y1="70" x2="512" y2="70" stroke="#313244" stroke-dasharray="4,4"/>
             <line x1="0" y1="120" x2="512" y2="120" stroke="#45475A"/>
             <path id="bar_0" d="M 28,120 L 28,25 Q 28,20 33,20 L 63,20 Q 68,20 68,25 L 68,120 Z" class="bar"/>
-            <text id="day_0" x="48" y="142" class="day">Tue</text>
-            <path id="bar_1" d="M 100,120 L 100,95 Q 100,90 105,90 L 135,90 Q 140,90 140,95 L 140,120 Z" class="bar"/>
-            <text id="day_1" x="120" y="142" class="day">Wed</text>
-            <path id="bar_2" d="M 172,120 L 172,116 Q 172,111 177,111 L 207,111 Q 212,111 212,116 L 212,120 Z" class="bar"/>
-            <text id="day_2" x="192" y="142" class="day">Thu</text>
-            <path id="bar_3" d="M 244,120 L 244,115 Q 244,110 249,110 L 279,110 Q 284,110 284,115 L 284,120 Z" class="bar"/>
-            <text id="day_3" x="264" y="142" class="day">Fri</text>
-            <path id="bar_4" d="M 316,120 L 316,97 Q 316,92 321,92 L 351,92 Q 356,92 356,97 L 356,120 Z" class="bar"/>
-            <text id="day_4" x="336" y="142" class="day">Sat</text>
-            <path id="bar_5" d="M 388,120 L 388,115 Q 388,110 393,110 L 423,110 Q 428,110 428,115 L 428,120 Z" class="bar"/>
-            <text id="day_5" x="408" y="142" class="day">Sun</text>
+            <text id="day_0" x="48" y="142" class="day">Wed</text>
+            <path id="bar_1" d="M 100,120 L 100,93 Q 100,88 105,88 L 135,88 Q 140,88 140,93 L 140,120 Z" class="bar"/>
+            <text id="day_1" x="120" y="142" class="day">Thu</text>
+            <path id="bar_2" d="M 172,120 L 172,90 Q 172,85 177,85 L 207,85 Q 212,85 212,90 L 212,120 Z" class="bar"/>
+            <text id="day_2" x="192" y="142" class="day">Fri</text>
+            <path id="bar_3" d="M 244,120 L 244,33 Q 244,28 249,28 L 279,28 Q 284,28 284,33 L 284,120 Z" class="bar"/>
+            <text id="day_3" x="264" y="142" class="day">Sat</text>
+            <path id="bar_4" d="M 316,120 L 316,92 Q 316,87 321,87 L 351,87 Q 356,87 356,92 L 356,120 Z" class="bar"/>
+            <text id="day_4" x="336" y="142" class="day">Sun</text>
+            <path id="bar_5" d="M 388,120 L 388,108 Q 388,103 393,103 L 423,103 Q 428,103 428,108 L 428,120 Z" class="bar"/>
+            <text id="day_5" x="408" y="142" class="day">Mon</text>
             <path id="bar_6" d="M 460,120 L 460,117 Q 460,112 465,112 L 495,112 Q 500,112 500,117 L 500,120 Z" class="bar-active"/>
-            <text id="day_6" x="480" y="142" class="day">Mon</text>
+            <text id="day_6" x="480" y="142" class="day">Tue</text>
         </g>
     </g>
 
